@@ -48,16 +48,9 @@ EA에서 구독 사용자가 비용을 보려면 **AO view charges**가 켜져 �
 
 ## EA 관리자 추가
 
-기존 Enterprise Administrator만 할 수 있습니다.
+기존 Enterprise Administrator만 할 수 있습니다. **Cost Management + Billing** > **Billing scopes** > Enrollment > **Access Control (IAM)** > **+ Add** > **Enterprise administrator** 순서입니다.
 
-1. Azure Portal에서 **Cost Management + Billing**을 엽니다.
-2. **Billing scopes**에서 Enrollment를 고릅니다.
-3. **Access Control (IAM)** > **+ Add** > **Enterprise administrator**를 선택합니다.
-4. 사용자 이메일과 인증 유형을 넣습니다. 조회와 export만 필요하면 읽기 전용으로 추가합니다.
-
-Department Administrator는 **Departments** > 부서 선택 > **Access Control (IAM)** > **+ Add**에서 추가합니다. DA·AO view charges는 Enrollment의 **Policies**에서 켭니다. 간접 EA는 파트너가 가격 공개를 켜야 합니다.
-
-[공식 절차: Add another enterprise administrator](https://learn.microsoft.com/azure/cost-management-billing/manage/direct-ea-administration#add-another-enterprise-administrator)
+역할 비교, 부서 관리자 추가, 비용 보기 정책, 관리자가 없을 때의 절차는 [EA 역할과 관리자 추가](06-ea-roles.md)에 정리했습니다.
 
 ## 만드는 방법
 

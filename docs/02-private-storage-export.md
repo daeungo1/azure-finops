@@ -6,6 +6,7 @@
 > - 예전에 안 됐던 기억도 맞습니다. 2021년 11월부터 2023년 7월까지 문서에 "방화벽이 없어야 한다"고 적혀 있었습니다.
 > - 핵심 조건은 **신뢰할 수 있는 Azure 서비스 허용**(`bypass=AzureServices`)과 **관리 ID 권한**입니다.
 > - `Public network access = Disabled`에서도 이 예외는 유지된다고 문서에 나옵니다. **직접 실행해 보지는 못했습니다.**
+> - 예외가 있습니다. **Network Security Perimeter 강제 모드**에서는 신뢰 서비스 예외가 적용되지 않습니다.
 
 ![Private storage export 구조](assets/private-export.svg)
 
@@ -76,6 +77,7 @@ A, B, D는 문서에 근거한 예상이고 C, E는 문서에서 추론한 예�
 
 - **네트워크 설정을 나중에 바꿨다면** export를 열어 다시 저장합니다. 그래야 관리 ID와 역할이 구성됩니다.
 - **쓰기는 되는데 파일이 안 열린다면** 사람이나 분석 도구의 읽기 경로 문제입니다. 신뢰 서비스 예외는 읽는 쪽에 적용되지 않으므로 Private Endpoint나 허용된 네트워크가 필요합니다.
+- **Public network access가 `SecuredByPerimeter`라면** 스토리지가 Network Security Perimeter(NSP)로 보호됩니다. NSP 강제(Enforced) 모드에서는 신뢰 서비스 예외가 적용되지 않으므로 export가 막힐 것으로 예상합니다. 전환(Transition) 모드는 기존 예외를 따릅니다. 강제 모드라면 NSP 접근 규칙이 필요하며, 비용 export에 맞는 규칙은 확인하지 못했습니다.
 - **Azure Policy**가 `bypass=None`을 강제하면 막힐 것으로 예상합니다.
 - 개체 복제의 대상 컨테이너는 쓸 수 없습니다.
 
@@ -83,4 +85,5 @@ A, B, D는 문서에 근거한 예상이고 C, E는 문서에서 추론한 예�
 
 - [Export 자습서](https://learn.microsoft.com/azure/cost-management-billing/costs/tutorial-improved-exports)
 - [스토리지 네트워크 보안의 제한과 신뢰 서비스](https://learn.microsoft.com/azure/storage/common/storage-network-security-limitations)
+- [스토리지의 Network Security Perimeter](https://learn.microsoft.com/azure/storage/common/storage-network-security-perimeter#access-modes)
 - [신뢰할 수 있는 Azure 서비스 목록](https://learn.microsoft.com/azure/storage/common/storage-network-security-trusted-azure-services)

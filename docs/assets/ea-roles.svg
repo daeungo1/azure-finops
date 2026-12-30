@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-label="EA 계층과 역할" font-family="Segoe UI, Malgun Gothic, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0078d4"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#008272"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b7791f"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b4fbb"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs>
+<rect width="960" height="470" rx="14" fill="#f7f9fb"/>
+<text x="28" y="40" font-size="20" font-weight="600" fill="#1f2937">EA 계층과 역할</text>
+<rect x="28" y="66" width="250" height="72" rx="10" fill="#fff" stroke="#0078d4" stroke-width="1.6"/><text x="44" y="94" font-size="15.5" font-weight="600" fill="#0078d4">Enrollment</text>
+<text x="44" y="118" font-size="13.5" fill="#374151">계약 전체</text>
+<rect x="400" y="66" width="532" height="72" rx="10" fill="#fff" stroke="#0078d4" stroke-width="1.6"/><text x="416" y="94" font-size="15.5" font-weight="600" fill="#0078d4">Enterprise Administrator</text>
+<text x="416" y="118" font-size="13.5" fill="#374151">전체 관리. 읽기 전용은 조회와 export만</text>
+<line x1="400" y1="102" x2="282" y2="102" stroke="#0078d4" stroke-width="2"  marker-end="url(#ab)"/>
+<text x="341" y="92" font-size="13" text-anchor="middle" fill="#0078d4">관리</text>
+<line x1="153" y1="138" x2="153" y2="161" stroke="#0078d4" stroke-width="2"  marker-end="url(#ab)"/>
+<rect x="28" y="164" width="250" height="72" rx="10" fill="#fff" stroke="#008272" stroke-width="1.6"/><text x="44" y="192" font-size="15.5" font-weight="600" fill="#008272">Department</text>
+<text x="44" y="216" font-size="13.5" fill="#374151">부서. 선택 사항</text>
+<rect x="400" y="164" width="532" height="72" rx="10" fill="#fff" stroke="#008272" stroke-width="1.6"/><text x="416" y="192" font-size="15.5" font-weight="600" fill="#008272">Department Administrator</text>
+<text x="416" y="216" font-size="13.5" fill="#374151">자기 부서. 비용은 DA view charges 필요</text>
+<line x1="400" y1="200" x2="282" y2="200" stroke="#008272" stroke-width="2"  marker-end="url(#at)"/>
+<text x="341" y="190" font-size="13" text-anchor="middle" fill="#008272">관리</text>
+<line x1="153" y1="236" x2="153" y2="259" stroke="#008272" stroke-width="2"  marker-end="url(#at)"/>
+<rect x="28" y="262" width="250" height="72" rx="10" fill="#fff" stroke="#b7791f" stroke-width="1.6"/><text x="44" y="290" font-size="15.5" font-weight="600" fill="#b7791f">Account</text>
+<text x="44" y="314" font-size="13.5" fill="#374151">구독을 묶는 단위</text>
+<rect x="400" y="262" width="532" height="72" rx="10" fill="#fff" stroke="#b7791f" stroke-width="1.6"/><text x="416" y="290" font-size="15.5" font-weight="600" fill="#b7791f">Account Owner</text>
+<text x="416" y="314" font-size="13.5" fill="#374151">계정마다 1명. 비용은 AO view charges 필요</text>
+<line x1="400" y1="298" x2="282" y2="298" stroke="#b7791f" stroke-width="2"  marker-end="url(#ag)"/>
+<text x="341" y="288" font-size="13" text-anchor="middle" fill="#b7791f">관리</text>
+<line x1="153" y1="334" x2="153" y2="357" stroke="#b7791f" stroke-width="2"  marker-end="url(#ag)"/>
+<rect x="28" y="360" width="250" height="72" rx="10" fill="#fff" stroke="#6b4fbb" stroke-width="1.6"/><text x="44" y="388" font-size="15.5" font-weight="600" fill="#6b4fbb">Subscription</text>
+<text x="44" y="412" font-size="13.5" fill="#374151">Azure 리소스</text>
+<rect x="400" y="360" width="532" height="72" rx="10" fill="#fff" stroke="#6b4fbb" stroke-width="1.6"/><text x="416" y="388" font-size="15.5" font-weight="600" fill="#6b4fbb">Azure RBAC 역할</text>
+<text x="416" y="412" font-size="13.5" fill="#374151">EA 역할과 별개. 스토리지 권한은 여기서 부여</text>
+<line x1="400" y1="396" x2="282" y2="396" stroke="#6b4fbb" stroke-width="2"  marker-end="url(#ap)"/>
+<text x="341" y="386" font-size="13" text-anchor="middle" fill="#6b4fbb">관리</text>
+</svg>

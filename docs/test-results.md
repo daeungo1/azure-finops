@@ -34,15 +34,17 @@
 | 시험 | 결과 |
 |---|---|
 | Actual 비용 보고서 생성 API | 성공. 약 7만 6천 행, 67열(MCA). 날짜 열은 일 단위 |
-| Amortized 비용 보고서 생성 API | 완료 확인 못 함. 여러 번 조회했으나 계속 처리 중(202) |
+| Amortized 비용 보고서 생성 API | 성공. 하루치 약 2천 7백 행, 67열(MCA). 약정 구매가 없어 모두 OnDemand |
+| 예약 추천 API | 성공. VM 추천 1건 |
+| Export 목록 API | 성공. 기존 export 0건 |
 | Advisor 비용 추천 API | 성공 |
 
 ## 하지 못한 시험
 
 | 시험 | 이유 | 필요한 것 |
 |---|---|---|
-| Private storage export 5가지 경우 | 구독이 읽기 전용 | 쓰기 가능한 구독의 Owner |
+| Private storage export 5가지 경우 | 구독이 읽기 전용 | 구독 재활성화 |
 | 유형별 실제 export 파일 | 위와 같음 | 위와 같음 |
 | Portal 화면 캡처 | 로그인 필요 | 사용자 로그인 |
-| EA 역할과 Enrollment 범위 | EA 계약 없음 | EA 읽기 전용 관리자 |
+| EA 역할과 Enrollment 범위 | EA 계약 없음. 시험 범위에서 제외하고 [문서로 정리](06-ea-roles.md) | 고객 EA 관리자의 확인 |
 | SRE Agent 보고서 실행 | 구독이 읽기 전용 | SRE Agent와 대상 리소스 그룹 |

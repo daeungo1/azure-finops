@@ -17,13 +17,14 @@ EA(Enterprise Agreement) 고객이 FinOps를 구성하기 전에 자주 묻는 �
 | 기존 Agent에 붙일 Billing MCP가 있나? | 있음. ARM MCP Server의 비용 도구(Preview) | 실측 + 문서 | [01](docs/01-mcp.md) |
 | Private 스토리지로 export가 되나? | 됨. 조건 있음 | 문서만. 실행은 미검증 | [02](docs/02-private-storage-export.md) |
 | EA에서 export 권한과 방법은? | Billing 역할 + 스토리지 권한 | 문서만. EA 범위는 미검증 | [03](docs/03-export-ea-guide.md) |
+| EA 관리자는 어떻게 추가하나? | 기존 EA 관리자만 추가 가능. 조회·export는 읽기 전용 역할로 충분 | 문서만. 시험 구독이 EA가 아님 | [06](docs/06-ea-roles.md) |
 | Export 데이터 샘플은? | 유형별 CSV 7개 | 공식 공개 샘플에서 발췌 | [samples](samples/README.md) |
 | Hourly export가 되나? | 안 됨. 대안 2가지 | 실측(조회 API·MCP) + 문서 | [04](docs/04-hourly.md) |
 | FinOps에 쓸 기능과 SRE Agent 활용은? | 단계별 구성안과 보고서 초안 | 일부 실측 + 문서 | [05](docs/05-finops-tools-and-sre-agent.md) |
 
 ## 표기
 
-- **실측**: 시험 구독에서 직접 호출해 결과를 확인했습니다. 시험 구독은 EA가 아니라 MCA 계약입니다.
+- **실측**: 시험 구독에서 직접 호출해 결과를 확인했습니다. 시험 구독은 EA가 아니라 MCA 계약이므로 EA 항목은 문서로만 정리했습니다.
 - **문서**: Microsoft 공식 문서에서 확인했고 직접 실행하지는 않았습니다.
 - **미검증**: 아직 확인하지 못했습니다. 고객 환경에 적용하기 전에 시험이 필요합니다.
 
