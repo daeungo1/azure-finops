@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-label="Private 스토리지 export의 접근 경로" font-family="Segoe UI, Malgun Gothic, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0078d4"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#008272"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b7791f"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b4fbb"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs>
+<rect width="960" height="400" rx="14" fill="#f7f9fb"/>
+<text x="28" y="40" font-size="20" font-weight="600" fill="#1f2937">Private 스토리지 export의 접근 경로</text>
+<rect x="28" y="80" width="250" height="110" rx="10" fill="#fff" stroke="#0078d4" stroke-width="1.6"/><text x="44" y="108" font-size="15.5" font-weight="600" fill="#0078d4">Cost Management export</text>
+<text x="44" y="132" font-size="13.5" fill="#374151">시스템 할당 관리 ID</text>
+<text x="44" y="153" font-size="13.5" fill="#374151">매일 결과 파일 쓰기</text>
+<rect x="28" y="258" width="250" height="100" rx="10" fill="#fff" stroke="#c0392b" stroke-width="1.6"/><text x="44" y="286" font-size="15.5" font-weight="600" fill="#c0392b">그 밖의 공용 접속</text>
+<text x="44" y="310" font-size="13.5" fill="#374151">인터넷에서 오는 일반 접속</text>
+<rect x="440" y="80" width="230" height="278" rx="10" fill="#fff" stroke="#008272" stroke-width="1.6"/><text x="456" y="108" font-size="15.5" font-weight="600" fill="#008272">스토리지</text>
+<text x="456" y="132" font-size="13.5" fill="#374151">공용 접근 차단</text>
+<text x="456" y="153" font-size="13.5" fill="#374151"></text>
+<text x="456" y="174" font-size="13.5" fill="#374151">신뢰할 수 있는 Azure</text>
+<text x="456" y="195" font-size="13.5" fill="#374151">서비스 허용: 켬</text>
+<text x="456" y="216" font-size="13.5" fill="#374151"></text>
+<text x="456" y="237" font-size="13.5" fill="#374151">관리 ID 역할:</text>
+<text x="456" y="258" font-size="13.5" fill="#374151">Storage Blob Data</text>
+<text x="456" y="279" font-size="13.5" fill="#374151">Contributor</text>
+<rect x="760" y="150" width="172" height="120" rx="10" fill="#fff" stroke="#6b4fbb" stroke-width="1.6"/><text x="776" y="178" font-size="15.5" font-weight="600" fill="#6b4fbb">분석 도구</text>
+<text x="776" y="202" font-size="13.5" fill="#374151">Private Endpoint로</text>
+<text x="776" y="223" font-size="13.5" fill="#374151">결과 파일 읽기</text>
+<line x1="278" y1="135" x2="436" y2="135" stroke="#0078d4" stroke-width="2"  marker-end="url(#ab)"/>
+<text x="357" y="122" font-size="13" text-anchor="middle" fill="#0078d4">신뢰 서비스 예외</text>
+<line x1="278" y1="308" x2="424" y2="308" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+<text x="351" y="296" font-size="13" text-anchor="middle" fill="#c0392b">차단</text>
+<path d="M424 300l12 16M436 300l-12 16" stroke="#c0392b" stroke-width="3"/>
+<line x1="760" y1="210" x2="674" y2="210" stroke="#6b4fbb" stroke-width="2"  marker-end="url(#ap)"/>
+<text x="717" y="198" font-size="13" text-anchor="middle" fill="#6b4fbb">읽기</text>
+</svg>

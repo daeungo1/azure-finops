@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" role="img" aria-label="SRE Agent 주간 FinOps 보고서 (설계안)" font-family="Segoe UI, Malgun Gothic, sans-serif">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0078d4"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#008272"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b7791f"/></marker><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b4fbb"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs>
+<rect width="960" height="390" rx="14" fill="#f7f9fb"/>
+<text x="28" y="40" font-size="20" font-weight="600" fill="#1f2937">SRE Agent 주간 FinOps 보고서 (설계안)</text>
+<rect x="28" y="80" width="210" height="110" rx="10" fill="#fff" stroke="#b7791f" stroke-width="1.6"/><text x="44" y="108" font-size="15.5" font-weight="600" fill="#b7791f">예약 작업</text>
+<text x="44" y="132" font-size="13.5" fill="#374151">매주 월요일 실행</text>
+<text x="44" y="153" font-size="13.5" fill="#374151">조사 프롬프트</text>
+<rect x="350" y="70" width="260" height="140" rx="10" fill="#fff" stroke="#0078d4" stroke-width="1.6"/><text x="366" y="98" font-size="15.5" font-weight="600" fill="#0078d4">SRE Agent</text>
+<text x="366" y="122" font-size="13.5" fill="#374151">비용 증가 상위 5개 선정</text>
+<text x="366" y="143" font-size="13.5" fill="#374151">지표와 변경 이력 조사</text>
+<text x="366" y="164" font-size="13.5" fill="#374151">보고서 작성</text>
+<rect x="722" y="80" width="210" height="110" rx="10" fill="#fff" stroke="#6b4fbb" stroke-width="1.6"/><text x="738" y="108" font-size="15.5" font-weight="600" fill="#6b4fbb">담당자</text>
+<text x="738" y="132" font-size="13.5" fill="#374151">Teams 또는 메일로 수신</text>
+<text x="738" y="153" font-size="13.5" fill="#374151">조치 여부 결정</text>
+<rect x="200" y="280" width="260" height="86" rx="10" fill="#fff" stroke="#008272" stroke-width="1.6"/><text x="216" y="308" font-size="15.5" font-weight="600" fill="#008272">ARM MCP Server</text>
+<text x="216" y="332" font-size="13.5" fill="#374151">비용, 예측, 리소스 구성</text>
+<rect x="520" y="280" width="260" height="86" rx="10" fill="#fff" stroke="#008272" stroke-width="1.6"/><text x="536" y="308" font-size="15.5" font-weight="600" fill="#008272">Azure Monitor</text>
+<text x="536" y="332" font-size="13.5" fill="#374151">사용률 지표, 변경 이력</text>
+<line x1="238" y1="135" x2="346" y2="135" stroke="#b7791f" stroke-width="2"  marker-end="url(#ag)"/>
+<text x="292.0" y="125" font-size="13" text-anchor="middle" fill="#b7791f">실행</text>
+<line x1="610" y1="135" x2="718" y2="135" stroke="#0078d4" stroke-width="2"  marker-end="url(#ab)"/>
+<text x="664.0" y="125" font-size="13" text-anchor="middle" fill="#0078d4">보고서</text>
+<line x1="420" y1="210" x2="360" y2="276" stroke="#0078d4" stroke-width="2"  marker-end="url(#ab)"/>
+<text x="360" y="240" font-size="13" text-anchor="middle" fill="#0078d4">조회</text>
+<line x1="545" y1="210" x2="610" y2="276" stroke="#0078d4" stroke-width="2"  marker-end="url(#ab)"/>
+<text x="608" y="240" font-size="13" text-anchor="middle" fill="#0078d4">조회</text>
+</svg>
